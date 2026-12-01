@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Pulau Terakhir — Game Survival</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #06283a; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #wrap { position: relative; width: min(100vw, 160vh); aspect-ratio: 8 / 5; }
+  canvas { width: 100%; height: 100%; display: block; background: #0b3d5c;
+    image-rendering: auto; border-radius: 6px; box-shadow: 0 0 60px rgba(0,0,0,.6); }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="800"></canvas></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
